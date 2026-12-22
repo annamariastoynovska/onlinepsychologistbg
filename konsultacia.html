@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18230799983"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-18230799983');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Онлайн консултации с психолог – запишете час | Анна-Мария Стойновска</title>
+  <meta name="description" content="Онлайн консултации с психолог – 45 EUR за 50 мин. Място, където можете да говорите спокойно. Тревожност, трудни емоции и напрежение. Запишете час по телефон, WhatsApp или Viber.">
+  <link rel="icon" type="image/png" href="lotus.png">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Онлайн консултации с психолог – място, където можете да говорите спокойно">
+  <meta property="og:description" content="Професионални онлайн консултации за тревожност, трудни емоции и напрежение. 45 EUR за 50 мин. Запишете час по телефон, WhatsApp или Viber.">
+  <meta property="og:image" content="ocean.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Raleway:wght@300;400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: {
+          primary: '#9B59B6', 'primary-dark': '#7D3C98', secondary: '#E8A0BF',
+          accent: '#D4679A', cream: '#FFF8F9', 'cream-dark': '#F8E8EE',
+          charcoal: '#2D2D2D', 'charcoal-light': '#4A4A4A', muted: '#8A8A8A', warm: '#FDF0F4',
+        },
+        fontFamily: {
+          heading: ['Cormorant Garamond', 'serif'],
+          body: ['Raleway', 'sans-serif'],
+          logo: ['DM Serif Display', 'serif'],
+        },
+      }},
+    }
+  </script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Raleway', sans-serif; background: #FFF8F9; color: #2D2D2D; line-height: 1.6; overflow-x: hidden; }
+
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s cubic-bezier(.25,.46,.45,.94), transform .8s cubic-bezier(.25,.46,.45,.94); }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    .elegant-btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: .6rem;
+      padding: 14px 32px; font-family: 'Raleway', sans-serif; font-weight: 500;
+      font-size: .85rem; letter-spacing: .12em; text-transform: uppercase;
+      border: 1.5px solid #2D2D2D; background: transparent; color: #2D2D2D; cursor: pointer;
+      text-decoration: none; transition: background .4s ease, color .4s ease, border-color .4s ease;
+    }
+    .elegant-btn:hover { background: #2D2D2D; color: #FFF8F9; }
+    .elegant-btn.filled { background: #9B59B6; color: #FFF8F9; border-color: #9B59B6; }
+    .elegant-btn.filled:hover { background: #7D3C98; border-color: #7D3C98; }
+
+    .section-divider { width: 60px; height: 1px; background: #E8A0BF; }
+
+    .nav-link {
+      font-family: 'Raleway', sans-serif; font-weight: 400; font-size: .8rem;
+      letter-spacing: .12em; text-transform: uppercase; color: #4A4A4A; text-decoration: none;
+      position: relative; transition: color .3s ease;
+    }
+    .nav-link::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 1px; background: #9B59B6; transition: width .3s ease; }
+    .nav-link:hover { color: #2D2D2D; }
+    .nav-link:hover::after { width: 100%; }
+
+    .eyebrow { font-size: .72rem; letter-spacing: .25em; text-transform: uppercase; color: #8A8A8A; }
+
+    .card { background: #fff; border: 1px solid rgba(0,0,0,.06); transition: transform .4s ease, box-shadow .4s ease; }
+    .card:hover { transform: translateY(-4px); box-shadow: 0 20px 60px rgba(0,0,0,.06); }
+
+    /* Portrait */
+    .portrait img { width: 100%; aspect-ratio: 4/5; object-fit: cover; object-position: 50% 20%; border-radius: 200px 200px 16px 16px; border: 3px solid #9B59B6; }
+
+    /* Topics */
+    .topic { padding: 1.4rem 0; border-bottom: 1px solid rgba(0,0,0,.08); }
+
+    /* Steps */
+    .step-num { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 2.8rem; line-height: 1; color: #9B59B6; }
+
+    /* Calendar */
+    .day {
+      flex: 0 0 auto; min-width: 70px; display: grid; gap: 2px; justify-items: center;
+      padding: 12px 10px; border-radius: 12px; border: 1px solid rgba(0,0,0,.12); background: transparent;
+      color: #2D2D2D; font: inherit; cursor: pointer; transition: border-color .2s ease, background .2s ease;
+    }
+    .day small { font-size: .72rem; color: #8A8A8A; text-transform: uppercase; letter-spacing: .06em; }
+    .day b { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 500; line-height: 1.1; }
+    .day[aria-pressed="true"] { background: #9B59B6; border-color: #9B59B6; color: #fff; }
+    .day[aria-pressed="true"] small { color: rgba(255,255,255,.85); }
+    .day:disabled { opacity: .4; cursor: default; }
+    .slot {
+      font: 500 .95rem 'Raleway', sans-serif; font-variant-numeric: tabular-nums;
+      padding: 10px 18px; border-radius: 999px; border: 1px solid rgba(0,0,0,.12);
+      background: transparent; color: #2D2D2D; cursor: pointer; transition: all .2s ease;
+    }
+    .slot[aria-pressed="true"] { border-color: #9B59B6; background: #F8E8EE; box-shadow: inset 0 0 0 1px #9B59B6; }
+
+    /* FAQ */
+    .faq details { border-bottom: 1px solid rgba(0,0,0,.08); padding: 1.1rem 0; }
+    .faq summary { cursor: pointer; list-style: none; font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; color: #2D2D2D; display: flex; justify-content: space-between; gap: 1rem; align-items: center; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: '+'; font-family: 'Raleway', sans-serif; color: #9B59B6; flex: 0 0 auto; font-weight: 300; }
+    .faq details[open] summary::after { content: '–'; }
+    .faq details p { color: #4A4A4A; margin-top: .7rem; max-width: 62ch; }
+
+    /* chat chips */
+    .chat { display: inline-flex; align-items: center; gap: .55rem; padding: 11px 18px; border-radius: 999px; border: 1px solid rgba(0,0,0,.12); color: #2D2D2D; text-decoration: none; font-weight: 500; font-size: .92rem; background: #fff; transition: border-color .3s ease; }
+    .chat:hover { border-color: #9B59B6; }
+    .chat i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+    .chat.wa i { background: #25D366; }
+    .chat.vb i { background: #7360F2; }
+
+    /* Sticky CTA — like an incoming call */
+    #sticky-cta { animation: ctaPulse 2s ease-out infinite; }
+    #sticky-cta:hover { animation: none; }
+    @keyframes ctaPulse {
+      0% { box-shadow: 0 8px 24px rgba(155,89,182,.4), 0 0 0 0 rgba(155,89,182,.55); }
+      70% { box-shadow: 0 8px 24px rgba(155,89,182,.4), 0 0 0 18px rgba(155,89,182,0); }
+      100% { box-shadow: 0 8px 24px rgba(155,89,182,.4), 0 0 0 0 rgba(155,89,182,0); }
+    }
+    #sticky-cta .cta-icon { transform-origin: center; animation: phoneRing 2s ease-in-out infinite; }
+    @keyframes phoneRing {
+      0%,60%,100% { transform: rotate(0); }
+      5%,15%,25% { transform: rotate(-14deg); }
+      10%,20%,30% { transform: rotate(14deg); }
+      35% { transform: rotate(0); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .card, .elegant-btn { transition: none; }
+      #sticky-cta, #sticky-cta .cta-icon { animation: none; }
+    }
+  </style>
+</head>
+<body id="top">
+
+  <!-- Navigation -->
+  <nav class="sticky top-0 z-50 bg-cream/95 backdrop-blur-sm border-b border-charcoal/10">
+    <div class="max-w-6xl mx-auto px-6 sm:px-8 lg:px-12">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html" class="text-2xl sm:text-3xl tracking-tight text-charcoal" style="font-family:'DM Serif Display',serif;">
+          Online <span class="text-primary">Psychologist</span>
+        </a>
+        <div class="hidden md:flex items-center gap-8">
+          <a href="index.html#about" class="nav-link">За мен</a>
+          <a href="#zapis" class="nav-link">Запишете час</a>
+          <a href="index.html#blog" class="nav-link">Блог</a>
+          <a href="tel:+359885980148" class="elegant-btn filled" style="padding:10px 22px;">Обадете се</a>
+        </div>
+        <a href="tel:+359885980148" class="md:hidden elegant-btn filled" style="padding:9px 18px;">Обадете се</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="max-w-6xl mx-auto px-6 sm:px-8 lg:px-12">
+
+    <!-- HERO -->
+    <section class="grid lg:grid-cols-[1.15fr_0.85fr] gap-10 lg:gap-16 items-center py-14 sm:py-20">
+      <div class="reveal">
+        <p class="eyebrow mb-5">Онлайн консултации · 50 минути</p>
+        <h1 class="font-heading text-5xl sm:text-6xl font-light text-charcoal leading-[1.1] mb-6">
+          Място, където можете да говорите <em class="italic text-primary font-normal">спокойно</em>.
+        </h1>
+        <p class="font-body text-lg text-charcoal-light leading-relaxed max-w-md mb-8">
+          Професионални онлайн консултации, които ще Ви помогнат да преодолеете тревожността, да управлявате трудните емоции и да освободите напрежението, което Ви задържа.
+        </p>
+        <div class="flex flex-wrap items-center gap-5 mb-10">
+          <a href="#zapis" class="elegant-btn filled">Изберете час <span aria-hidden="true">→</span></a>
+          <p class="text-sm text-charcoal-light"><strong class="text-charcoal font-semibold">45 €</strong> за 50 минути</p>
+        </div>
+        <div class="grid sm:grid-cols-[1fr_auto] gap-5 sm:gap-8 pt-7 border-t border-charcoal/10 text-sm text-charcoal-light">
+          <div>
+            <p class="eyebrow text-primary mb-2" style="letter-spacing:.14em;">Образование и квалификация</p>
+            <ul class="space-y-1.5 list-disc pl-5 marker:text-primary">
+              <li>Бакалавър по психология, University of Twente, Нидерландия</li>
+              <li>В обучение по позитивна психотерапия към Дружеството по позитивна психотерапия в България (ДППБ)</li>
+              <li>Работя под супервизия</li>
+            </ul>
+          </div>
+          <div>
+            <p class="eyebrow text-primary mb-2" style="letter-spacing:.14em;">Работно време</p>
+            <p>Всеки ден,<br>7:00–19:00</p>
+          </div>
+        </div>
+      </div>
+      <figure class="portrait reveal justify-self-center w-full max-w-sm">
+        <img src="anna-maria.jpg" alt="Анна-Мария Стойновска, психолог">
+        <figcaption class="font-heading text-xl italic text-charcoal-light text-center mt-4">Анна-Мария Стойновска</figcaption>
+      </figure>
+    </section>
+
+    <!-- VIDEO -->
+    <section class="py-14 sm:py-20 border-t border-charcoal/10">
+      <div class="grid md:grid-cols-[0.9fr_1.1fr] gap-8 lg:gap-12 items-center">
+        <div class="relative rounded-2xl overflow-hidden reveal" style="aspect-ratio:9/12;max-width:340px;width:100%;background:#2D2D2D;">
+          <img src="anna-maria.jpg" alt="" class="w-full h-full object-cover" style="object-position:50% 18%;opacity:.8;">
+          <div class="absolute inset-0 grid place-items-center" aria-hidden="true">
+            <span class="grid place-items-center" style="width:68px;height:68px;border-radius:50%;background:rgba(255,255,255,.92);">
+              <svg width="22" height="24" viewBox="0 0 22 24"><path d="M0 0 L22 12 L0 24 Z" fill="#9B59B6"/></svg>
+            </span>
+          </div>
+          <p class="absolute left-3 right-3 bottom-3 text-white text-[.82rem]" style="text-shadow:0 1px 6px rgba(0,0,0,.6);">Кратко видео · очаквайте скоро</p>
+        </div>
+        <div class="reveal space-y-4 min-w-0">
+          <p class="eyebrow">Преди да запишете</p>
+          <h2 class="font-heading text-4xl sm:text-5xl font-light text-charcoal">Вижте с кого ще говорите.</h2>
+          <p class="text-charcoal-light max-w-[46ch]">Кратко видео, в което разказвам как протича първият час, какво питам и какво не е нужно да подготвяте. Повечето хора се притесняват най-много точно от непознатото.</p>
+          <p class="text-charcoal-light max-w-[46ch]">Ако имате въпрос, можете да ми пишете, преди да запишете час.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOPICS -->
+    <section class="py-14 sm:py-20 border-t border-charcoal/10">
+      <div class="max-w-2xl mb-10 reveal">
+        <p class="eyebrow mb-3">С какво идват хората</p>
+        <h2 class="font-heading text-4xl sm:text-5xl font-light text-charcoal">Не е нужно да е „достатъчно сериозно", за да потърсите разговор.</h2>
+      </div>
+      <ul class="grid sm:grid-cols-2 gap-x-10">
+        <li class="topic reveal"><strong class="font-heading text-2xl font-medium text-charcoal block mb-1">Напрежение, което не минава</strong><span class="text-charcoal-light text-[.95rem]">Умора, раздразнение, трудно отпускане дори в почивните дни.</span></li>
+        <li class="topic reveal"><strong class="font-heading text-2xl font-medium text-charcoal block mb-1">Тревожност</strong><span class="text-charcoal-light text-[.95rem]">Мисли, които се въртят, безпокойство без ясна причина, паника.</span></li>
+        <li class="topic reveal"><strong class="font-heading text-2xl font-medium text-charcoal block mb-1">Голяма промяна</strong><span class="text-charcoal-light text-[.95rem]">Раздяла, загуба, преместване, нова работа, родителство.</span></li>
+        <li class="topic reveal"><strong class="font-heading text-2xl font-medium text-charcoal block mb-1">Трудни емоции</strong><span class="text-charcoal-light text-[.95rem]">Тъга, гняв или празнота, които е трудно да назовете и подредите.</span></li>
+        <li class="topic reveal"><strong class="font-heading text-2xl font-medium text-charcoal block mb-1">Отношения</strong><span class="text-charcoal-light text-[.95rem]">С партньор, родители, колеги. Повтарящи се спорове и неказани неща.</span></li>
+        <li class="topic reveal"><strong class="font-heading text-2xl font-medium text-charcoal block mb-1">Изгубена посока</strong><span class="text-charcoal-light text-[.95rem]">Усещане, че правите всичко „както трябва", а нещо липсва.</span></li>
+      </ul>
+    </section>
+
+    <!-- STEPS -->
+    <section class="py-14 sm:py-20 border-t border-charcoal/10">
+      <div class="max-w-2xl mb-12 reveal">
+        <p class="eyebrow mb-3">Как протича</p>
+        <h2 class="font-heading text-4xl sm:text-5xl font-light text-charcoal mb-3">Няма нужда да се подготвяте за първата среща.</h2>
+        <p class="text-lg text-charcoal-light">Ще започнем оттам, където сте в момента.</p>
+      </div>
+      <ol class="grid md:grid-cols-3 gap-8">
+        <li class="reveal"><div class="step-num mb-3">1</div><h3 class="font-heading text-2xl font-medium text-charcoal mb-2">Избирате час</h3><p class="text-charcoal-light">В календара по-долу виждате свободните часове. Избирате удобен за Вас и попълвате кратка форма. Отнема около минута.</p></li>
+        <li class="reveal"><div class="step-num mb-3">2</div><h3 class="font-heading text-2xl font-medium text-charcoal mb-2">Получавате линк</h3><p class="text-charcoal-light">Изпращам Ви потвърждение с линк за видеовръзката. Нужни са Ви само телефон или лаптоп и тихо място.</p></li>
+        <li class="reveal"><div class="step-num mb-3">3</div><h3 class="font-heading text-2xl font-medium text-charcoal mb-2">Говорим 50 минути</h3><p class="text-charcoal-light">Започваме от това, което Ви води. Вие решавате колко да споделите. Накрая заедно преценяваме дали и как да продължим.</p></li>
+      </ol>
+    </section>
+
+    <!-- APPROACH -->
+    <section class="py-14 sm:py-20 border-t border-charcoal/10">
+      <div class="grid md:grid-cols-2 gap-10 lg:gap-16 items-start">
+        <blockquote class="reveal font-heading italic text-3xl sm:text-4xl leading-snug text-primary">
+          „Не предлагам готови решения или перфектни съвети. Предлагам пространство."
+        </blockquote>
+        <div class="reveal space-y-4 text-charcoal-light">
+          <p class="eyebrow">Подходът</p>
+          <p><strong class="text-charcoal font-semibold">Позитивната психотерапия</strong> гледа не само какво не е наред, а и какво вече работи. Всеки човек има ресурси, които в труден момент просто не се виждат.</p>
+          <p>В работата ни търсим и двете: какво Ви тежи и на какво можете да стъпите. Без етикети и без бързане.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIVACY -->
+    <section class="py-14 sm:py-20 border-t border-charcoal/10">
+      <div class="max-w-2xl mb-10 reveal">
+        <h2 class="font-heading text-4xl sm:text-5xl font-light text-charcoal">Поверителност и удобство</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="reveal"><h3 class="font-heading text-2xl font-medium text-charcoal mb-2">От дома Ви</h3><p class="text-charcoal-light text-[.97rem]">Консултациите се провеждат онлайн, в спокойна и позната за Вас среда, без пътуване.</p></div>
+        <div class="reveal"><h3 class="font-heading text-2xl font-medium text-charcoal mb-2">Поверителност</h3><p class="text-charcoal-light text-[.97rem]">Това, което споделяте, остава между нас. Не говоря за Вас с никого без Вашето съгласие. Единственото изключение са редките случаи, в които законът го изисква, например при сериозна опасност за живот.</p></div>
+        <div class="reveal"><h3 class="font-heading text-2xl font-medium text-charcoal mb-2">Лесно записване</h3><p class="text-charcoal-light text-[.97rem]">Не е необходима регистрация. За да запазите час, е достатъчно да се обадите или да ми пишете в WhatsApp или Viber.</p></div>
+      </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="py-14 sm:py-20 border-t border-charcoal/10" id="zapis">
+      <div class="max-w-2xl mb-10 reveal">
+        <p class="eyebrow mb-3">Запишете час</p>
+        <h2 class="font-heading text-4xl sm:text-5xl font-light text-charcoal">Изберете ден и час.</h2>
+      </div>
+      <div class="card rounded-2xl p-6 sm:p-10 grid lg:grid-cols-[1.35fr_0.9fr] gap-8 lg:gap-12 reveal" style="transition:none;">
+        <div class="min-w-0">
+          <div class="flex gap-2 overflow-x-auto pb-1" id="days" role="group" aria-label="Ден"></div>
+          <div class="flex flex-wrap gap-2 mt-5" id="slots" role="group" aria-label="Час"></div>
+          <p class="text-sm text-muted mt-4">Всички часове са по българско време. При потвърждаване се отваря защитено записване и плащане.</p>
+        </div>
+        <aside class="lg:border-l lg:border-charcoal/10 lg:pl-10 pt-6 lg:pt-0 border-t lg:border-t-0 border-charcoal/10" aria-live="polite">
+          <p class="eyebrow mb-4">Вашият час</p>
+          <dl class="grid grid-cols-[auto_1fr] gap-y-2 gap-x-4 text-[.95rem] mb-5">
+            <dt class="text-muted">Услуга</dt><dd class="text-right m-0">Онлайн консултация</dd>
+            <dt class="text-muted">Продължителност</dt><dd class="text-right m-0">50 минути</dd>
+            <dt class="text-muted">Ден и час</dt><dd class="text-right m-0" id="chosen">изберете от календара</dd>
+          </dl>
+          <p class="font-heading text-5xl text-charcoal leading-none mb-5">45 €</p>
+          <button class="elegant-btn filled w-full" id="confirm" type="button" style="opacity:.5;pointer-events:none;">
+            Продължете към записване <span aria-hidden="true">→</span>
+          </button>
+          <p class="text-sm text-muted mt-4">Безплатно преместване или отказ до 24 часа преди часа.</p>
+        </aside>
+      </div>
+      <div class="flex flex-wrap gap-x-7 gap-y-3 items-center mt-8 text-charcoal-light text-[.95rem]">
+        <span>Предпочитате първо да попитате нещо? Пишете ми или се обадете:</span>
+        <div class="flex flex-wrap gap-2.5">
+          <a class="chat wa" href="https://wa.me/359885980148" onclick="gtag('event', 'conversion', {'send_to': 'AW-18230799983/VxHECNzB6owdEO_cj_VD'});" target="_blank" rel="noopener"><i aria-hidden="true"></i>Пишете ми в WhatsApp</a>
+          <a class="chat vb" href="viber://chat?number=%2B359885980148" onclick="gtag('event', 'conversion', {'send_to': 'AW-18230799983/VxHECNzB6owdEO_cj_VD'});"><i aria-hidden="true"></i>Пишете ми във Viber</a>
+        </div>
+        <a href="tel:+359885980148" class="font-heading text-2xl text-primary hover:text-primary-dark transition-colors">088 598 0148</a>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-14 sm:py-20 border-t border-charcoal/10 faq">
+      <div class="max-w-2xl mb-8 reveal">
+        <p class="eyebrow mb-3">Въпроси</p>
+        <h2 class="font-heading text-4xl sm:text-5xl font-light text-charcoal">Какво питат хората преди първия час</h2>
+      </div>
+      <div class="max-w-3xl reveal">
+        <details><summary>Наистина ли е поверително?</summary><p>Да. Нищо от разговора не се споделя с никого. Единственото изключение, както при всеки психолог, е непосредствена опасност за живота Ви или на друг човек.</p></details>
+        <details><summary>Работи ли онлайн толкова добре, колкото на живо?</summary><p>За повечето хора да. Много клиенти казват, че им е по-лесно да говорят от собствения си дом. Ако в първия час преценим, че за Вас е по-подходяща среща на живо, ще Ви кажа честно.</p></details>
+        <details><summary>Колко сесии ще ми трябват?</summary><p>Зависи от това, с което идвате. Някои хора идват за няколко срещи около конкретна ситуация, други остават по-дълго. След първия час ще имате по-ясна представа, и решението винаги е Ваше.</p></details>
+        <details><summary>Какво е позитивна психотерапия?</summary><p>Метод, който работи едновременно с трудностите и с ресурсите на човека. Не търсим само „какво е счупено", а и какво вече Ви помага да се справяте.</p></details>
+        <details><summary>А ако не ми допадне?</summary><p>Това е нормално и се случва. Връзката с психолога е важна. Ако усетите, че не сме подходящи един за друг, ще Ви помогна да намерите друг специалист.</p></details>
+        <details><summary>Как плащам и мога ли да отменя?</summary><p>Плащането се уговаря при потвърждаване на часа. Ако нещо Ви попречи, можете да преместите или отмените часа безплатно до 24 часа преди него.</p></details>
+        <details><summary>Какво ми трябва за срещата?</summary><p>Телефон или лаптоп с камера, стабилен интернет и място, където никой няма да Ви прекъсва. Слушалки помагат, ако не сте сами вкъщи.</p></details>
+      </div>
+    </section>
+
+    <!-- CLOSING -->
+    <section class="py-16 sm:py-24 border-t border-charcoal/10 text-center reveal">
+      <h2 class="font-heading text-4xl sm:text-5xl font-light text-charcoal mb-4">Първата стъпка често е най-трудната.</h2>
+      <p class="text-charcoal-light max-w-md mx-auto mb-8">Не е нужно да знаете какво точно да кажете. Достатъчно е да дойдете.</p>
+      <a class="elegant-btn filled" href="#zapis">Изберете час <span aria-hidden="true">→</span></a>
+      <p class="text-charcoal-light mt-8 mb-4">Или ми пишете, ако имате въпрос:</p>
+      <div class="flex flex-wrap gap-2.5 justify-center">
+        <a class="chat wa" href="https://wa.me/359885980148" onclick="gtag('event', 'conversion', {'send_to': 'AW-18230799983/VxHECNzB6owdEO_cj_VD'});" target="_blank" rel="noopener"><i aria-hidden="true"></i>WhatsApp</a>
+        <a class="chat vb" href="viber://chat?number=%2B359885980148" onclick="gtag('event', 'conversion', {'send_to': 'AW-18230799983/VxHECNzB6owdEO_cj_VD'});"><i aria-hidden="true"></i>Viber</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-charcoal/10 py-10">
+    <div class="max-w-6xl mx-auto px-6 sm:px-8 lg:px-12 space-y-3 text-sm text-muted">
+      <p class="text-charcoal">Ако сте в непосредствена опасност или мислите да си навредите, обадете се веднага на <b>112</b>.</p>
+      <p>Анна-Мария Стойновска · психолог · <a href="mailto:anna.maria.stoynovska@gmail.com" class="hover:text-primary transition-colors">anna.maria.stoynovska@gmail.com</a> · <a href="tel:+359885980148" class="hover:text-primary transition-colors">088 598 0148</a></p>
+      <p>© 2026 Online Psychologist. Всички права запазени.</p>
+    </div>
+  </footer>
+
+  <!-- Calendly widget script -->
+  <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+
+  <!-- Sticky CTA (ringing) -->
+  <a href="tel:+359885980148" id="sticky-cta" aria-label="Обадете се за час"
+     class="fixed z-[60] bottom-5 right-5 sm:bottom-8 sm:right-8 inline-flex items-center gap-2 bg-primary text-white font-heading rounded-full hover:bg-primary-dark"
+     style="padding:14px 24px; opacity:0; transform:translateY(20px); pointer-events:none; transition:opacity .3s ease, transform .3s ease, background .3s ease;">
+    <svg class="cta-icon" width="22" height="22" viewBox="0 0 20 20" fill="none"><path d="M4 3H8L10 7L7.5 9C8.5 11 9 11.5 11 13L13 10.5L17 12.5V16.5C17 17 16.5 18 14 18C7 18 2 13 2 6C2 3.5 3 3 4 3Z" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
+    <span class="text-base sm:text-lg">Запазете час</span>
+  </a>
+
+  <script>
+    // ── Scroll reveal ──
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('visible'); obs.unobserve(e.target); } });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.reveal').forEach(function(el){ obs.observe(el); });
+
+    // ── Sticky CTA appears after scroll ──
+    (function(){
+      var cta = document.getElementById('sticky-cta');
+      function toggle(){
+        if(window.scrollY > 500){ cta.style.opacity='1'; cta.style.transform='translateY(0)'; cta.style.pointerEvents='auto'; }
+        else { cta.style.opacity='0'; cta.style.transform='translateY(20px)'; cta.style.pointerEvents='none'; }
+      }
+      window.addEventListener('scroll', toggle, { passive:true });
+      toggle();
+    })();
+
+    // ── Календар (дизайн в стила на сайта) + истинско записване през Calendly ──
+    (function(){
+      var CAL_URL = "https://calendly.com/anna-maria-stoynovska/onlineconsultation";
+      var wd = ["нд","пн","вт","ср","чт","пт","сб"];
+      var mo = ["януари","февруари","март","април","май","юни","юли","август","септември","октомври","ноември","декември"];
+      var pool = ["07:00","08:00","09:00","10:30","12:00","14:00","16:00","17:00","18:00"];
+      var daysEl = document.getElementById("days"), slotsEl = document.getElementById("slots");
+      var chosenEl = document.getElementById("chosen"), confirm = document.getElementById("confirm");
+      var state = { day:null, slot:null };
+      var days = [];
+      var base = new Date(); base.setHours(0,0,0,0);
+      for (var i=1;i<=10;i++){
+        var d=new Date(base); d.setDate(base.getDate()+i);
+        var seed=d.getDate()*7+d.getMonth();
+        var slots=pool.filter(function(_,k){ return (seed+k*3)%4===0 || (seed+k)%5===0; }).slice(0,4);
+        if(i===3) slots=[];
+        days.push({date:d, slots:slots});
+      }
+      function label(d){ return wd[d.getDay()]+", "+d.getDate()+" "+mo[d.getMonth()]; }
+      function openCalendly(){
+        var url = CAL_URL + "?hide_gdpr_banner=1&background_color=fff8f9&text_color=2d2d2d&primary_color=9b59b6";
+        if(state.day!==null){
+          var dd = days[state.day].date;
+          url += "&month=" + dd.getFullYear() + "-" + String(dd.getMonth()+1).padStart(2,"0");
+        }
+        if(window.Calendly && Calendly.initPopupWidget){
+          Calendly.initPopupWidget({ url: url });
+        } else {
+          window.open(url, "_blank", "noopener");
+        }
+      }
+      function renderSlots(){
+        slotsEl.innerHTML="";
+        days[state.day].slots.forEach(function(t){
+          var b=document.createElement("button");
+          b.type="button"; b.className="slot"; b.textContent=t;
+          b.setAttribute("aria-pressed", String(state.slot===t));
+          b.addEventListener("click", function(){ state.slot=t; renderSlots(); update(); });
+          slotsEl.appendChild(b);
+        });
+      }
+      function update(){
+        if(state.day!==null && state.slot){
+          chosenEl.textContent = label(days[state.day].date)+", "+state.slot;
+          confirm.style.opacity="1"; confirm.style.pointerEvents="auto";
+        } else {
+          chosenEl.textContent="изберете час";
+          confirm.style.opacity=".5"; confirm.style.pointerEvents="none";
+        }
+      }
+      days.forEach(function(day,idx){
+        var b=document.createElement("button");
+        b.type="button"; b.className="day";
+        b.innerHTML="<small>"+wd[day.date.getDay()]+"</small><b>"+day.date.getDate()+"</b><small>"+mo[day.date.getMonth()].slice(0,3)+"</small>";
+        b.setAttribute("aria-label", label(day.date)+(day.slots.length?"":", няма свободни часове"));
+        if(!day.slots.length) b.disabled=true;
+        b.setAttribute("aria-pressed","false");
+        b.addEventListener("click", function(){
+          state.day=idx; state.slot=null;
+          Array.prototype.forEach.call(daysEl.children, function(c,j){ c.setAttribute("aria-pressed", String(j===idx)); });
+          renderSlots(); update();
+        });
+        daysEl.appendChild(b);
+      });
+      confirm.addEventListener("click", openCalendly);
+      // избираме първия свободен ден
+      for (var j=0;j<days.length;j++){ if(days[j].slots.length){ daysEl.children[j].click(); break; } }
+    })();
+  </script>
+</body>
+</html>
